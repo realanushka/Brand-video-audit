@@ -1,0 +1,75 @@
+[
+  {
+    "id": "in-asci-label",
+    "area": "rules_safety",
+    "check": "paid_label",
+    "text": "A paid video needs a clear label for long enough.",
+    "source": "https://www.ascionline.in/the-asci-code-guidelines/ (read 23 December 2026)",
+    "status": "unconfirmed",
+    "country": "IN",
+    "needs_deal": true,
+    "where": [
+      "screen"
+    ],
+    "words": [
+      "advertisement",
+      "ad",
+      "#ad",
+      "sponsored",
+      "#sponsored",
+      "collaboration",
+      "partnership",
+      "employee",
+      "free gift",
+      "affiliate"
+    ],
+    "fix_type": "edit",
+    "look_for": [
+      "in association with",
+      "in partnership with",
+      "in collaboration with",
+      "presented by",
+      "powered by",
+      "collab",
+      "partner",
+      "gifted",
+      "#gifted",
+      "thanks to"
+    ]
+  },
+  {
+    "id": "in-label-voice",
+    "area": "rules_safety",
+    "check": "visual",
+    "text": "Government guide: say the label in the voice too, in the same language, and not only with the platform tool.",
+    "source": "Department of Consumer Affairs guide, see section_tech_stack/01, question 4",
+    "status": "unconfirmed",
+    "country": "IN",
+    "needs_deal": true,
+    "fix_type": "voice_over"
+  },
+  {
+    "id": "in-asci-health",
+    "area": "rules_safety",
+    "check": "claim",
+    "text": "For health and nutrition posts, the creator needs a qualification and must show it.",
+    "source": "https://www.ascionline.in/the-asci-code-guidelines/ (read 23 December 2026), addendum of 6 March 2025",
+    "status": "unconfirmed",
+    "claim": "The speaker gives health or nutrition advice.",
+    "country": "IN",
+    "needs_deal": true,
+    "fix_type": "person"
+  },
+  {
+    "id": "in-asci-money",
+    "area": "rules_safety",
+    "check": "claim",
+    "text": "For money and investment advice, the creator needs the right registration or qualification.",
+    "source": "https://www.ascionline.in/the-asci-code-guidelines/ (read 23 December 2026), addendum of 6 March 2025",
+    "status": "unconfirmed",
+    "claim": "The speaker gives money or investment advice.",
+    "country": "IN",
+    "needs_deal": true,
+    "fix_type": "person"
+  }
+]

@@ -1,0 +1,4 @@
+# For scoring against a person's answers. Not installed yet: first we need marked creator videos.
+jiwer==4.0.0
+scikit-learn==1.10.0
+statsmodels==0.15.0

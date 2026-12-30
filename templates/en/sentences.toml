@@ -1,0 +1,252 @@
+# Every sentence the creator or reviewer gets. Change the words here, not in the code.
+# {{ name }} is filled in by code. If a value is missing, the tool stops and does not send half a sentence.
+
+[about]
+approved_by = ""      # write your name here after you have read every sentence
+
+[fix]                 # what to do, for a draft
+caption = "Change the caption or the post settings."
+caption_word = "Take “{{ quote }}” out of the caption."
+screen_word = "Change the text on the screen: take out “{{ quote }}”."
+speech_word = "Take out “{{ quote }}”. If your face is not visible there, record a new voice-over for this line. If it is visible, trim the line or say it again. Then update the subtitle."
+code_screen = "Change the text on the screen from “{{ quote }}” to “{{ right }}”."
+code_speech = "Say the right code, “{{ right }}”, instead of “{{ quote }}”. Then update the subtitle."
+code_caption = "Change “{{ quote }}” to “{{ right }}” in the caption."
+code_missing = "Show or say the code “{{ right }}”."
+add_caption = "Add {{ options }} to the caption."
+add_words = "Say or show this: {{ options }}."
+label = "Add a clear label such as {{ options }}. Keep it on the screen long enough, where nothing covers it."
+edit = "Edit this part of the video."
+voice_over = "Record this line again, or trim it. Then update the subtitle."
+reshoot = "Film this part again. The rest of the video can stay."
+music = "Send us the details of the music and the licence: track name and artist, where it came from, who has the licence, which platforms and countries, the dates, and if paid ads are allowed. If you do not have them, use other music."
+ask_brand = "Wait. We are asking the brand."
+person = "A person decides what to do."
+never = "This cannot be fixed. Do not publish this video."
+
+[posted]              # what to do, when the video is already published
+caption = "Change the caption or the post settings."
+edit = "The picture and sound of a published post normally cannot be changed. A person decides if you must post a corrected video."
+person = "A person decides what to do with the published post."
+ask_brand = "A person asks the brand and decides if the post must pause."
+
+[done]                # "done when"
+word = "Done when “{{ quote }}” is gone from the voice, the screen and the caption."
+code = "Done when the voice, the screen and the caption all show “{{ right }}”."
+label = "Done when the label is easy to read for the time that the rule asks."
+music = "Done when we have the licence and a person has checked it."
+present = "Done when it can be heard or read in the video or caption."
+other = "Done when a person has checked it again."
+
+[tip]
+low_volume = "The sound is quiet (measured {{ measured }} LUFS; we suggest {{ wanted }} or louder). Raise the volume of the whole video a little."
+noise = "There is a lot of noise behind your voice. If you can, clean the sound or record in a quieter room."
+short_text = "The text at {{ at }} is on screen for about {{ shown }} s. Reading it takes about {{ need }} s. Keep it a little longer, or use fewer words."
+late_start = "Nothing is said or written in the first {{ seconds }} s. Try to start with your first line sooner."
+silence = "There is no sound for {{ seconds }} s at {{ start_at }}. Trim it, unless you wanted the pause."
+unchanged_shot = "The same shot stays for {{ seconds }} s from {{ start_at }}. A closer view or a cut could help, if it fits your style."
+topic = "The first 5 seconds may not say what the video is about. You could name the topic sooner, in your own words."
+topic_line = "The first 5 seconds may not say what the video is about. You could open with your own line from {{ at }}: “{{ line }}”"
+blurry = "The picture looks blurry for about {{ seconds }} s from {{ at }}. If you did not want this, clean the lens, tap to focus, and film it again, or use another clip."
+dark = "The picture is very dark for about {{ seconds }} s from {{ at }}. Raise the brightness, or film near a window or a lamp, if a dark look was not planned."
+small_picture = "The video is only {{ wide }} x {{ high }} pixels. Export it again in 1080 x 1920, from the original film."
+name_late = "The name {{ name }} comes first at {{ at }}, in the second half. Say or show it sooner."
+name_missing = "The tool did not find the name {{ name }} in the speech or on the screen. Please check, and say or show it once clearly."
+no_subtitles = "Most of the spoken words are not on the screen. Add subtitles, in the app or in your editor."
+no_ask = "The last {{ seconds }} s do not ask people to do anything. Add one short line, such as “link in bio” or “use my code”, if it fits the brief."
+
+[why]                 # why it can matter; common sense, not a promise of more views
+late_start = "People may scroll on before they know what the video is about."
+topic = "People may scroll on before they know what the video is about."
+topic_line = "People may scroll on before they know what the video is about."
+name_late = "People who leave early never learn which brand it is."
+name_missing = "People may like the video and still not know the brand."
+blurry = "People cannot see the product or your face well."
+dark = "People cannot see the product well, above all on a phone outside."
+small_picture = "It can look soft on a new phone, and small text becomes hard to read."
+low_volume = "People may miss your words, or turn the sound up and then jump at the next video."
+noise = "Your words are harder to understand."
+silence = "People may think that the video has ended."
+short_text = "People cannot finish reading it."
+no_subtitles = "Many people watch without sound."
+unchanged_shot = "A picture that does not change can lose attention."
+no_ask = "People may like the video but not know what to do next."
+
+[goal]                # how the creator knows that it is done
+late_start = "Words or text start in the first 2 to 3 seconds."
+topic = "A new viewer knows the topic after 5 seconds."
+topic_line = "A new viewer knows the topic after 5 seconds."
+name_late = "The name can be heard or read in the first half."
+name_missing = "The name can be heard or read at least once."
+blurry = "The product and your face are sharp."
+dark = "The product is easy to see on a phone."
+small_picture = "The new file is 1080 x 1920 pixels."
+low_volume = "Your voice is as loud as in other videos in the app."
+noise = "Every word is easy to understand on a phone speaker."
+silence = "There is no long gap, or you want it there."
+short_text = "You can read the text aloud, slowly, before it goes."
+no_subtitles = "The video can be understood without sound."
+unchanged_shot = "The picture changes, or you decided to keep it."
+no_ask = "The ending tells people one thing to do."
+
+[area]                # one line for each area
+hook_now = "Words or text start straight away. The tool cannot say if they are interesting."
+hook = "Words or text start after {{ seconds }} s. The tool cannot say if they are interesting."
+no_words = "No clear words or text were read. A person must watch the first seconds."
+message = "The name is there from {{ at }}."
+no_name = "The name was not found clearly."
+not_read = "The words were not fully read, or they are not English. A person must check."
+picture = "Not blurry or very dark for long, in {{ count }} measured pictures."
+plain_picture = "Most pictures are too plain to measure. A person must look."
+no_picture = "The pictures could not be measured. A person must look."
+sound = "The voice is loud enough and clear enough."
+silent = "The video has no sound."
+no_voice = "No speech was read, so the voice could not be measured. A person must listen."
+voice_unknown = "Music plays, or the sound is too short, so the tool could not check for noise behind the voice. A person must listen."
+text = "{{ count }} longer texts stay long enough to read."
+no_text = "There is no longer text on the screen to measure."
+pace = "The picture changes {{ count }} times. No shot stays longer than {{ most }} s."
+ending = "Near the end, people are told what to do: “{{ words }}” (from {{ at }})."
+no_ending = "No clear ending was read. A person must watch it."
+
+[story]               # the six story questions, as a person reads them
+hook = "A start that makes people curious"
+need = "A problem, a feeling or a real moment"
+message = "One clear message"
+product = "The brand or product is part of the story"
+close = "A clear ending, not only a last sentence"
+next = "It tells people what to do next"
+eye = "First pictures that catch the eye"          # the next three: only for a video without speech
+seen = "The product is easy to see"
+clear = "The brand is clear"
+
+[story_tip]
+hook = "Start with a question, a surprise or a promise."
+need = "Add one line about a problem, a feeling or a real moment."
+message = "Say the main idea in one short line."
+product = "Say how you use the product, or what you think of it."
+close = "End with a result: what changed for you, or what you want people to remember."
+next = "Tell people one next step, such as visit a store or a website. A line at the end or in the caption is enough."
+eye = "Start with your strongest picture: movement, a close-up or a surprise."
+seen = "Show the product large, sharp and in good light for a moment."
+clear = "Show the brand name or logo larger, or for longer."
+
+[story_why]
+hook = "People decide in the first seconds if they keep watching."
+need = "People understand a story better when it is about someone's life."
+message = "People remember one idea better than many."
+product = "Then the product does not feel like an extra ad."
+close = "A story without an end can feel cut off."
+next = "Interested people otherwise do not know where to go."
+eye = "Without a voice, the first pictures must make people stop."
+seen = "Without a voice, the picture must show what the product is."
+clear = "Nobody says the name, so people must be able to read it."
+
+[story_goal]
+hook = "The first line makes a new viewer want to know more."
+need = "One line tells why this matters to you."
+message = "A friend can say in one sentence what the video is about."
+product = "One line connects the product with your own life."
+close = "The last line sounds like an ending."
+next = "A new viewer can say what to do after watching."
+eye = "A new viewer wants to see more after 3 seconds."
+seen = "A new viewer can describe the product."
+clear = "A new viewer can name the brand after watching once."
+
+[audience]            # the three audience questions
+topic = "A topic that these people care about"
+occasion = "A use or a moment from their life"
+words = "Words and tone that suit them"
+
+[audience_tip]
+topic = "Talk about something that matters to this audience."
+occasion = "Show or name a moment from their life, such as a day at work or a family event."
+words = "Use easier words here, or a tone that suits this audience."
+
+[audience_why]
+topic = "People stay when the topic is about them."
+occasion = "People can then see themselves using the product."
+words = "Difficult words or a wrong tone can make people leave."
+
+[audience_goal]
+topic = "One line is clearly about this audience."
+occasion = "One line or scene shows when they would use it."
+words = "Someone from this audience understands every line."
+
+[story_note]
+visual = "No one, or almost no one, speaks in this video, so it was checked as a visual ad."
+weak_done = "A person sees that this weak point is gone in the new draft."
+few_words = "The video has too few words, so AI on this PC cannot tell. A person must watch it."
+no_audience = "Nobody told the tool who the video is for. Write it on the page “Check a video”."
+partly = "Not all words were read, so AI may have missed something."
+audience = "Compared with: {{ audience }}"
+audience_saved = "Compared with the saved audience of the brand, which nobody has confirmed: {{ audience }}"
+not_allowed = "Gemini was not used, because nobody allowed this video to be sent to Google."
+gemini_failed = "Gemini did not answer, so Qwen on this PC was used."
+failed = "This check did not work. A person must watch the video."
+
+[watch]               # Gemini is the main viewer, Qwen is the backup
+used = "Gemini watched the whole video with sound. Our own tools then checked the brands, words and music that it reported. Gemini can be wrong, and it never makes the decision."
+not_allowed = "Gemini was not used, because nobody allowed this video to be sent to Google. Qwen on this PC did the work."
+failed = "Gemini did not answer, so Qwen on this PC did the work."
+hard_text = "The text “{{ text }}” at {{ at }} is hard to read against the picture. Add a dark box or a shadow behind it."
+hard_text_why = "Many people watch without sound, so they need to read the text."
+hard_text_done = "You can read the text easily on a phone."
+
+[good]
+brand_shown = "The name {{ name }} is on the screen at {{ at }}."
+fast_start = "You start talking straight away."
+no_silence = "There are no long silent gaps."
+volume = "The volume is good."
+code_right = "The code {{ right }} is correct at {{ at }}."
+
+[message]
+hello = "Hi! Thank you for the video. We have checked your {{ state }} for {{ brand }}."
+keep = "Please keep:"
+must = "Please change before you post:"
+must_posted = "Please change in your post:"
+nothing_yet = "We have not found anything that you must change so far."
+waiting = "Our team is still checking some points. Please wait for our final answer before you post."
+waiting_posted = "Our team is still checking some points. Please wait for our final answer before you change the post."
+optional = "Only ideas. You decide:"
+goodbye = "Please send us the new version when it is ready. If something here was planned, tell us."
+goodbye_ok = "If you have a question, please ask us."
+
+[music]
+none = "No clear music was found. Quiet music may be missed. A person listens."
+no_sound = "The video has no sound. If music is added in the app before posting, tell us which track."
+form_says_none = "Please check: music was heard at {{ at }}, but the form says there is none."
+no_details = "Music was heard at {{ at }}. Nobody has given us details yet. Ask the creator for: {{ missing }}."
+no_proof = "Music was heard at {{ at }}. The details are filled in, but there is no proof file. Ask for the licence or a screenshot of it."
+no_match = "Music was heard at {{ at }}. The details do not match the plan: {{ problems }}."
+ready = "Music was heard at {{ at }}. All details are filled in and a proof file is given. A person must open the file and check it."
+
+[product]
+no_photo = "No photo of {{ product }} was given, so the tool could not compare. Ask the brand for photos."
+look = "These moments look most like the brand's photos of {{ product }}: {{ at }}. The tool cannot say that it is the same product. A person compares them."
+failed = "The photo comparison did not run. A person compares the product with the brand's photos."
+
+[compare]
+no_rule = "This check is not used for the new draft, so the tool cannot say if it is fixed."
+rule_changed = "The rule changed after the first draft, so the two results cannot be compared. A person must look."
+not_read = "The new draft was not fully read for this check. A person must look."
+old_not_found = "Today's check does not find the old problem in the first draft either. So it cannot prove that it is fixed."
+same_words = "“{{ quote }}” is still in the new draft{% if at %} at {{ at }}{% endif %}."
+other_words = "“{{ old }}” is gone, but now there is “{{ new }}”{% if at %} at {{ at }}{% endif %}."
+gone_ask = "“{{ quote }}” was not found any more, but a person must confirm it. {{ reason }}"
+changed_ask = "“{{ old }}” is gone, and “{{ new }}” is there now{% if at %} at {{ at }}{% endif %}. That looks right, but a person must confirm it."
+near = "“{{ quote }}” is gone, but “{{ near }}”{% if at %} at {{ at }}{% endif %} looks very similar. A person must look."
+changed = "The line was changed from “{{ old }}” to “{{ new }}”. A person must check the new words."
+same_place = "The tool reads other words now, but the video looks or sounds the same at {{ at }}. A person must check."
+same_place_person = "A person said there is no problem now, but the video looks or sounds the same at {{ at }}. Check both drafts again."
+two_answers = "“{{ quote }}” is in both drafts{% if at %} (now at {{ at }}){% endif %}, but the two answers differ. Check both drafts again."
+same_video = "The two videos look and sound the same, so the video cannot have fixed this. Check both drafts again."
+person = "{{ person }} checked the new draft and said: no problem. {{ reason }}"
+right_words = "“{{ quote }}” is in the new draft{% if at %} at {{ at }}{% endif %}, and the check is now met."
+gone = "“{{ quote }}” is gone. Everything that this check needs was read, and no similar words were found."
+new_rule = "This check is new, or it changed after the first draft."
+new_answered = "A person said “No problem” about this check in the first draft."
+new_other = "A person said “No problem” about this check in the first draft{% if old %}, but that was about “{{ old }}”{% endif %}. “{{ new }}” is something else."
+new_missed = "These words were already in the first draft, but the check did not stop there."
+new_edit = "This came with the new draft."
+failed = "The two drafts could not be compared. A person must look at this check."

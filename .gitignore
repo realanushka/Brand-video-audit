@@ -1,0 +1,41 @@
+# Secrets
+gemini_key.txt
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Private and large data (brand files, uploads, reports, AI models, test media)
+/brands/
+/data/
+/runs/
+/models/
+/tests/media/
+*.mp4
+*.mov
+*.wav
+*.sqlite3
+*.sqlite3-*
+
+# Python
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-cache-files-*/
+
+# Website
+node_modules/
+.next/
+.next-test/
+*.tsbuildinfo
+next-env.d.ts
+
+# Logs, system and editor files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

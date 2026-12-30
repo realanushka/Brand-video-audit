@@ -1,0 +1,12 @@
+[
+  {
+    "id": "other-brand-names",
+    "area": "brief",
+    "check": "other_brand",
+    "text": "Another brand is named. Ask the brand if this is allowed.",
+    "source": "our own check, asked for after the Tanishq2 test",
+    "status": "unconfirmed",
+    "critical": false,
+    "fix_type": "ask_brand"
+  }
+]

@@ -1,0 +1,103 @@
+[folders]
+data = "data"
+runs = "runs"
+models = "models"
+
+[upload]                      # starting values
+max_mb = 200
+max_seconds = 120
+types = ["mp4", "mov"]
+
+[models]
+speech_en = "small"
+text_detect = "PP-OCRv5_mobile_det"
+text_read_en = "en_PP-OCRv5_mobile_rec"
+scene = "qwen3-vl:2b-instruct"
+judge = "qwen3:4b-instruct"
+product_match = "models/siglip2/vision_model_quantized.onnx"
+voice_score = "models/dnsmos/sig_bak_ovr.onnx"
+music = "models/ced-tiny"
+
+[ollama]
+address = "http://127.0.0.1:11434"
+temperature = 0
+seed = 7
+num_ctx = 4096
+num_predict = 400
+
+[speech]
+language_chance = 0.5         # starting value
+no_speech_limit = 0.6         # starting value; a line at or above this is not proof (Phase 2)
+
+[frames]
+per_second = 2
+opening_per_second = 5
+opening_seconds = 3
+close_look_seconds = 1
+longest_side = 1280
+scan_extra_per_second = 1     # most extra frames from the every-frame scan, on average
+
+[scene]
+most_frames = 24              # starting value
+longest_side = 640            # good enough for Qwen; about 17 s a picture either way on this PC
+
+[parts]
+agree = 0.7                   # starting value: two AI readings must agree on this share of the lines
+
+[tips]                        # starting values
+max_tips = 5
+late_start_seconds = 3
+silence_seconds = 1.0
+unchanged_shot_seconds = 8
+low_volume_lufs = -23
+blur = 0.6                    # 0 sharp, 1 blurry. Real pictures of 2 Tanishq videos: 0.40 or less; blurred copies: 0.68 or more
+dark = 60                     # brightness of the light parts, 0 to 255; real pictures were mostly above 100
+bad_picture_seconds = 3       # blurry or dark for less time than this is not named
+small_picture = 700           # the short side of the video, in pixels
+ending_seconds = 6            # where "link in bio" or "use my code" is expected
+reading_words_per_second = 4  # text shown for less time than this needs is "too short"
+
+[story]                       # who watches the video: pictures, claims, other brands, parts, storytelling and audience fit
+provider = "gemini"           # "gemini" = main; it needs a key and a tick for each video. Without these, or after a failure: Qwen, the backup. "qwen" = always Qwen
+gemini_model = "gemini-3.5-flash-lite"
+gemini_key_file = "gemini_key.txt"   # one line, never in git. Or set GEMINI_API_KEY
+start_seconds = 6             # where a hook must be
+end_seconds = 12              # where the end of the story must be
+least_words = 12              # fewer words than this: "could not tell"
+most_letters = 6000           # what fits in one question for Qwen
+
+[watch]                       # our own tools check what Gemini said; starting values
+most_brands = 8               # more names than this are not taken
+sure_reading = 0.8            # second look: the text reader must be this sure
+look_seconds = 1              # second look: also this long before and after the moment that Gemini gave
+
+[sound]                       # starting values, from tests/models/try_sound.py
+music_chance = 0.3            # with music: 0.42 or more; without: 0.03 or less, on 7 clips
+noisy_background = 2.3        # invented noisy voice 2.2; clean voices 3.1 or more; one Hindi clip 2.5
+
+[product]                     # starting values
+most_frames = 24
+logo_points = 10              # logo details that must sit in the right places
+
+[limits_seconds]              # a stage is stopped after this; reset after Phase 2
+prepare = 180
+speech = 600
+screen_text = 900
+scene = 1200
+sound = 120
+product = 180
+ask_gemini = 900              # upload and two questions to Google
+watch = 600                   # the second look, and two small questions to Google about the words
+parts = 300
+judge = 1800                  # raised in Phase 5: many claims in a 2-minute video
+tips = 600
+close_look = 900
+other = 60
+
+[jobs]
+application_version = "flow-5"
+max_recovery_attempts = 3
+audits_at_once = 1
+
+[keep]
+delete_videos_after_days = 0  # 0 = not decided; ask MarkGrid

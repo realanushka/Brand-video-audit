@@ -1,0 +1,47 @@
+[
+  {
+    "id": "yt-paid-setting",
+    "area": "rules_safety",
+    "check": "visual",
+    "text": "Turn on the paid promotion setting in YouTube Studio, also for Shorts.",
+    "source": "https://support.google.com/youtube/answer/17596007",
+    "status": "unconfirmed",
+    "platform": "youtube",
+    "needs_deal": true,
+    "fix_type": "caption"
+  },
+  {
+    "id": "meta-paid-setting",
+    "area": "rules_safety",
+    "check": "visual",
+    "text": "Turn on the paid partnership label. Check the live page: we could not confirm this rule.",
+    "source": "https://help.instagram.com/1109894795810258 (page did not load)",
+    "status": "unconfirmed",
+    "platform": "meta",
+    "needs_deal": true,
+    "fix_type": "caption"
+  },
+  {
+    "id": "tiktok-paid-setting",
+    "area": "rules_safety",
+    "check": "visual",
+    "text": "Turn on the commercial content setting. Check the live page: we could not confirm this rule.",
+    "source": "https://www.tiktok.com/legal/bc-policy (page did not open)",
+    "status": "unconfirmed",
+    "platform": "tiktok",
+    "needs_deal": true,
+    "fix_type": "caption"
+  },
+  {
+    "id": "music-rights",
+    "area": "rules_safety",
+    "check": "music",
+    "text": "Music needs permission for this brand, this platform and these dates.",
+    "where": [
+      "sound"
+    ],
+    "source": "Our own check, from the 11 music questions (research file 06)",
+    "status": "unconfirmed",
+    "fix_type": "person"
+  }
+]

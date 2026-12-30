@@ -1,0 +1,191 @@
+# The plain questions on the result page. A person may change the words here. Restart the engine after a change.
+#
+# ask  = the question            ok  = the answer that clears the check
+# bad  = the answer that makes it a problem to fix
+# who  = whom to ask, when the reader does not know
+# help = optional: one line that makes the question easier
+# also_ok = optional: a second answer that clears the check
+# note = optional: the words for the list "Before posting"
+# paid = true: if we do not know that the video is paid, "ok" also covers "it is not a paid video"
+#
+# {brand} {product} {quote} {claim} {expected} {text} are filled in. First the rule's own id is looked up, then its kind.
+
+[rule.in-label-voice]
+note = "If it is a paid video: say in the voice too that it is an ad."
+ask = "Does the speaker say out loud that this is an ad?"
+ok = "Yes, they say it"
+bad = "No, they do not say it"
+who = "the creator or your legal team"
+help = "The government guide asks for it in the voice too, not only on the screen."
+paid = true
+
+[rule.in-asci-health]
+ask = "Does anyone give health or food advice in this video?"
+ok = "No, or their qualification is shown"
+bad = "Yes, and no qualification is shown"
+who = "your legal team"
+
+[rule.in-asci-money]
+ask = "Does anyone give money or investment advice in this video?"
+ok = "No, or they have the right registration"
+bad = "Yes, and they do not have it"
+who = "your legal team"
+
+[rule.meta-paid-setting]
+note = "If it is a paid video: switch on the “Paid partnership” label in Instagram or Facebook."
+ask = "Will the “Paid partnership” label be switched on in Instagram or Facebook?"
+ok = "Yes, it will be on"
+bad = "No, it will be off"
+who = "the creator"
+help = "This is a setting of the post. It cannot be seen in the video."
+paid = true
+
+[rule.yt-paid-setting]
+note = "If it is a paid video: switch on the “paid promotion” setting in YouTube."
+ask = "Will the “paid promotion” setting be switched on in YouTube?"
+ok = "Yes, it will be on"
+bad = "No, it will be off"
+who = "the creator"
+help = "This is a setting of the post. It cannot be seen in the video."
+paid = true
+
+[rule.tiktok-paid-setting]
+note = "If it is a paid video: switch on the commercial content setting in TikTok."
+ask = "Will the commercial content setting be switched on in TikTok?"
+ok = "Yes, it will be on"
+bad = "No, it will be off"
+who = "the creator"
+help = "This is a setting of the post. It cannot be seen in the video."
+paid = true
+
+[rule.tanishq-largest]
+ask = "Does the video say that Tanishq is the largest or number one jewellery brand?"
+ok = "No, or the brand has proof"
+bad = "Yes, and there is no proof"
+who = "the brand"
+
+[rule.tanishq-purity]
+ask = "Does the video say that the jewellery is hallmarked, certified or of a certain purity?"
+ok = "No, or it is true for this product"
+bad = "Yes, and it is not proven"
+who = "the brand"
+
+[rule.tanishq-invest]
+ask = "Does the video say that jewellery is a good investment?"
+ok = "No, or the brand allows it"
+bad = "Yes, and the brand has not allowed it"
+who = "the brand"
+
+[rule.atog-no-use-visuals]
+ask = "Does the video show anyone wearing or using the product?"
+ok = "No"
+bad = "Yes, it shows this"
+who = "the brand"
+
+[rule.halo-no-explicit]
+ask = "Does the video show anything explicit, or anyone using the ring?"
+ok = "No"
+bad = "Yes, it shows this"
+who = "the brand"
+
+[kind.music]
+ask = "Is there permission to use this music?"
+ok = "Yes, we have permission"
+bad = "No, we do not have it"
+who = "the creator"
+help = "It must cover this brand, this platform and these dates."
+
+[kind.music_not_heard]
+ask = "Is there any music in the video that has no permission?"
+ok = "No"
+bad = "Yes, there is"
+who = "the creator"
+
+[kind.other_brand]
+ask = "Is {brand} okay with “{quote}” being in this video?"
+ok = "Yes, it is okay"
+bad = "No, it must come out"
+who = "the brand"
+
+[kind.other_brand_not_found]
+ask = "Is another brand named or shown in this video?"
+ok = "No, or {brand} allows it"
+bad = "Yes, and it is not allowed"
+who = "the brand"
+
+[kind.product]
+ask = "Does the video show the right product: {product}?"
+ok = "Yes, it is the right one"
+bad = "No, it is a different one"
+who = "the brand"
+
+[kind.claim]
+ask = "Does the video say or suggest this: “{claim}”?"
+ok = "No, it does not"
+bad = "Yes, it does"
+who = "the brand"
+
+[kind.claim_needs_proof]
+ask = "Does the video say or suggest this: “{claim}”?"
+ok = "No, or the brand has proof"
+bad = "Yes, and there is no proof"
+who = "the brand"
+
+[kind.banned_word]
+ask = "Is it okay that the video has the words “{quote}”?"
+ok = "Yes, it is okay here"
+bad = "No, it must come out"
+who = "the brand"
+help = "The rule: {text}"
+
+[kind.banned_word_not_found]
+ask = "Does the video say or show any of the words below?"
+ok = "No, or the brand allows it"
+bad = "Yes, and it is not allowed"
+who = "the brand"
+
+[kind.competitors]
+ask = "Does anyone name a competitor of {brand}?"
+ok = "No, or the brand allows it"
+bad = "Yes, and it is not allowed"
+who = "the brand"
+
+[kind.required_word]
+ask = "Does the video do what the brief asks: “{text}”?"
+ok = "Yes, it does"
+bad = "No, it is missing"
+who = "the creator"
+
+[kind.exact_code]
+ask = "Is the code in the video exactly {expected}?"
+ok = "Yes, exactly"
+bad = "No, it is different or missing"
+who = "the brand"
+
+[kind.paid_label]
+ask = "Can viewers clearly see that this is an ad?"
+ok = "Yes, it is clear"
+bad = "No, it is not clear"
+who = "the creator or your legal team"
+help = "A paid video needs a clear word on the screen, such as “ad” or “sponsored”."
+
+[kind.paid_label_unknown_deal]
+ask = "Is this a paid video? If yes, is it clear that it is an ad?"
+ok = "It is not a paid video"
+also_ok = "It is paid, and the ad label is clear"
+bad = "It is paid, but the ad label is not clear"
+who = "the creator or the brand"
+help = "Paid also means a free product, a commission, or working for the brand. A clear label is a word on the screen, such as “ad” or “sponsored”."
+
+[kind.unread]
+ask = "Please listen: does the video say anything that is not allowed?"
+ok = "No, I listened and it is fine"
+bad = "Yes, something is not allowed"
+who = "someone who understands the language of the video"
+help = "If yes, write the words and the time in the note."
+
+[kind.other]
+ask = "Does the video follow this rule: “{text}”?"
+ok = "Yes, it follows it"
+bad = "No, it breaks it"
+who = "the brand"

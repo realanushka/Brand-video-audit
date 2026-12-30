@@ -1,0 +1,10 @@
+{
+  "note": "practice: look at freely. limits: only to choose numbers in settings.toml. locked: open once, at the end (Phase 11). All videos of one creator stay in one set.",
+  "practice": [
+    {"file": "samples/Tanishq1.mp4", "creator": "tanishq-campaign"},
+    {"file": "samples/Tanishq2.mp4", "creator": "vogue-forces-of-fashion"},
+    {"file": "brand-video-audit/tests/media/invented_ad.mp4", "creator": "invented"}
+  ],
+  "limits": [],
+  "locked": []
+}

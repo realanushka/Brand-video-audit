@@ -1,0 +1,25 @@
+{
+  "state": "draft",
+  "speech_languages": [
+    "en"
+  ],
+  "text_languages": [
+    "en"
+  ],
+  "platform": "instagram",
+  "country": "IN",
+  "format": "reel",
+  "product": "Halo",
+  "deal": "paid",
+  "boosted": false,
+  "music": {
+    "has_music": "not sure",
+    "track": "not sure",
+    "came_from": "not sure",
+    "licence_holder": "not sure",
+    "platforms_and_countries": "not sure",
+    "dates": "not sure",
+    "paid_use": "not sure"
+  },
+  "proof_files": []
+}
